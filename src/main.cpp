@@ -97,7 +97,7 @@ int main(int argc, char** argv) {
             disk_path = argv[++i];
         } else if (arg == "--boot-cdrom" && i + 1 < argc) {
             if (!cdrom_path.empty()) {
-                std::cerr << "Only one CD-ROM image can be attached.\\n";
+                std::cerr << "Only one CD-ROM image can be attached.\n";
                 return 1;
             }
             cdrom_path = argv[++i];
